@@ -67,24 +67,8 @@ Discover Hybrid Cloud HPC solutions from IBM to capably meet today’s business 
 
 
 
-## **Team Members**
-### Dev Team Members
-| Name              | Email                   | Phone          | Country |
-|-------------------|-------------------------|----------------|---------|
-| Anand Reddy       | Anand.Reddy7@ibm.com    | +91-9113849443 | India   |
-| David             | janesmith@example.com   | (987) 654-3210 | US      | 
+## [**Team Members**](https://github.com/lazy-anand/python-login-page/wiki/Team-Members)
 
-### QE Team Members
-| Name              | Email                   | Phone          | Country |
-|-------------------|-------------------------|----------------|---------|
-| Anand Reddy       | Anand.Reddy7@ibm.com    | +91-9113849443 | India   |
-| David             | janesmith@example.com   | (987) 654-3210 | US      | 
-
-### Performence Team Members
-| Name              | Email                   | Phone          | Country |
-|-------------------|-------------------------|----------------|---------|
-| Anand Reddy       | Anand.Reddy7@ibm.com    | +91-9113849443 | India   |
-| David             | janesmith@example.com   | (987) 654-3210 | US      | 
 
 ## **SetUp Dev System**
 
