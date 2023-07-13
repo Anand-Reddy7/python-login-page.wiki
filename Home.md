@@ -32,3 +32,5 @@ Discover Hybrid Cloud HPC solutions from IBM to capably meet today’s business 
 ## **HPC Dev System Setup**
 
 - [**SetUp Dev System**](https://github.com/lazy-anand/python-login-page/wiki/SetUp-Dev-System)
+
+## **Additional Training related to WES HPC specific**
