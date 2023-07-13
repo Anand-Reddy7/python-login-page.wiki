@@ -2,16 +2,25 @@
 
 ## [****IBM Spectrum LSF****](#IBM-Spectrum-LSF)
 
-IBM Spectrum LSF allows you to deploy high-performance computing (HPC) clusters by using IBM Spectrum LSF as HPC scheduling software. This offering uses open source Terraform-based automation to provision and configure IBM Cloud resources. With simple steps to define configuration properties and use automated deployment, you can build your own HPC clusters in minutes. IBM Spectrum LSF also enables configuration for auto-scaling, so IBM Spectrum LSF clusters can automatically add and remove worker nodes based on workload specifications. This allows you to take full advantage of consumption-based pricing and pay for cloud resources only when they are needed.
+IBM Spectrum LSF allows you to deploy high-performance computing (HPC) clusters by using IBM Spectrum LSF as HPC scheduling software. This offering uses open-source Terraform-based automation to provision and configure IBM Cloud resources. With simple steps to define configuration properties and use automated deployment, you can build your own HPC clusters in minutes. IBM Spectrum LSF also enables configuration for auto-scaling, so IBM Spectrum LSF clusters can automatically add and remove worker nodes based on workload specifications. This allows you to take full advantage of consumption-based pricing and pay for cloud resources only when they are needed.
 
+### Training and Dev KT videos
 
-**HPC Spectrum LSF Training** - https://ibm.ent.box.com/file/1052400772898
+HPC Spectrum LSF Training - https://ibm.ent.box.com/file/1052400772898
 
-**IBM Spectrum LSF Level 2** - https://yourlearning.ibm.com/activity/PLAN-33A814E0EF25
+IBM Spectrum LSF Level 2 - https://yourlearning.ibm.com/activity/PLAN-33A814E0EF25
 
-**Spectrum LSF level 3 (for tech sellers)** - https://yourlearning.ibm.com/activity/PLAN-71090C52DB6C
+Spectrum LSF level 3 (for tech sellers) - https://yourlearning.ibm.com/activity/PLAN-71090C52DB6C
 
-**Spectrum LSF Dev KT sessions** - https://ibm.ent.box.com/folder/190881598214
+Spectrum LSF Dev KT sessions - https://ibm.ent.box.com/folder/190881598214
+
+### Other Details 
+
+GitHub Repo - https://github.com/IBM-Cloud/hpc-cluster-lsf
+
+IBM Spectrum LSF Catalog tile - https://cloud.ibm.com/catalog/content/terraform-1623200063-71606cab-c6e1-4f95-a47a-2ce541dcbed8-global
+
+IBM Cloud Doc - https://cloud.ibm.com/docs/ibm-spectrum-lsf 
 
 
 ## [****IBM Spectrum Symphony****](#IBM-Spectrum-Symphony)
