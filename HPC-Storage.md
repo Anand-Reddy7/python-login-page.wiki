@@ -21,3 +21,5 @@ IBM Spectrum Scale is a high-performance, highly available, clustered file syste
   - IBM Cloud Spectrum LSF Catalog tile - https://cloud.ibm.com/catalog/content/ibm-spectrum-scale-d722b6b6-8bb5-4506-8f0f-03a5f05a3d6e-global
 
   - IBM Cloud Doc - https://cloud.ibm.com/docs/hpc-spectrum-scale
+
+  - Scale TDP for the 3Q22 release (added support for persistent storage) -  https://ibm.ent.box.com/file/954282415492
