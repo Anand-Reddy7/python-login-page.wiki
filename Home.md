@@ -24,24 +24,11 @@ Discover Hybrid Cloud HPC solutions from IBM to capably meet today’s business 
 
 - [****IBM Storage****](https://github.com/lazy-anand/python-login-page/wiki/HPC-Storage)
 
-## [**Team Members**](https://github.com/lazy-anand/python-login-page/wiki/Team-Members)
+## **HPC Workforce**
+
+- [**Team Members**](https://github.com/lazy-anand/python-login-page/wiki/Team-Members)
 
 
-## **SetUp Dev System**
+## **HPC Dev System Setup**
 
-Install pre-required software on MAC laptop.
-
-- [Home Brew](https://ourcodeworld.com/articles/read/1392/how-to-install-and-use-homebrew-in-macos-big-sur) 
-- [Visual Studio](https://code.visualstudio.com/download)
-- [Terraform](https://formulae.brew.sh/formula/terraform)
-- [TfSwitch](https://tfswitch.warrensbox.com/Install/)
-- [Git](https://git-scm.com/download/mac)
-- [Python](https://docs.python-guide.org/starting/install3/osx/)
-
-
-Install IBM Cloud CLI and required plugins
-```sh
-curl -fsSL https://clis.cloud.ibm.com/install/osx | sh
-ibmcloud plugin install vpc-infrastructure
-```
-
+- [**SetUp Dev System**](https://github.com/lazy-anand/python-login-page/wiki/SetUp-Dev-System)
