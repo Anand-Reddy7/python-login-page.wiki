@@ -22,6 +22,10 @@ IBM Spectrum LSF allows you to deploy high-performance computing (HPC) clusters 
 
   - IBM Cloud Doc - https://cloud.ibm.com/docs/ibm-spectrum-lsf 
 
+  - LSF SRB from 2Q21 (our first HPC solution) -  https://ibm.ent.box.com/file/794250644231
+
+  - LSF TDP for the 3Q22 release (added dedicated host and Scale scratch storage support) - https://ibm.ent.box.com/file/980299726656
+
 
 ## [****2. IBM Spectrum Symphony****](#IBM-Spectrum-Symphony)
 
@@ -44,6 +48,8 @@ IBM Spectrum Symphony allows you to deploy high-performance computing (HPC) clus
   - IBM Cloud Spectrum Symphony Catalog tile - https://cloud.ibm.com/catalog/content/terraform-1627942334-78300480-b376-4185-9812-b7ae00d82765-global
 
   - IBM Cloud Doc - https://cloud.ibm.com/docs/hpc-spectrum-symphony
+
+  - Symphony SRB from 1Q22 (included addition of Scale scratch storage support to our initial Symphony offering) - https://ibm.ent.box.com/file/901420927481
 
 ## [****3. Slurm on IBM Cloud****](#Slurm-on-IBM-Cloud)
 
