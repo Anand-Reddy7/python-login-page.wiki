@@ -33,6 +33,12 @@ IBM Spectrum Symphony allows you to deploy high-performance computing (HPC) clus
 
   - Spectrum Symphony level 2 - https://yourlearning.ibm.com/activity/PLAN-81A382B8872D
 
+### Other Details
+
+  - GitHub Repo - https://github.com/IBM-Cloud/hpc-cluster-symphony
+  - IBM Cloud Spectrum Symphony Catalog tile - https://cloud.ibm.com/catalog/content/terraform-1627942334-78300480-b376-4185-9812-b7ae00d82765-global
+  - IBM Cloud Doc - https://cloud.ibm.com/docs/hpc-spectrum-symphony
+
 ## [****Slurm on IBM Cloud****](#Slurm-on-IBM-Cloud)
 
 Slurm on IBM Cloud enables customers to deploy HPC clusters on IBM Cloud infrastructure that use the Slurm Workload Manager as a scheduling software. The deployment is performed by using Terraform and IBM Cloud Schematics as automation frameworks.
