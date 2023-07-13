@@ -6,30 +6,32 @@ IBM Spectrum LSF allows you to deploy high-performance computing (HPC) clusters 
 
 ### Training and Dev KT videos
 
-HPC Spectrum LSF Training - https://ibm.ent.box.com/file/1052400772898
+  - HPC Spectrum LSF Training - https://ibm.ent.box.com/file/1052400772898
 
-IBM Spectrum LSF Level 2 - https://yourlearning.ibm.com/activity/PLAN-33A814E0EF25
+  - IBM Spectrum LSF Level 2 - https://yourlearning.ibm.com/activity/PLAN-33A814E0EF25
 
-Spectrum LSF level 3 (for tech sellers) - https://yourlearning.ibm.com/activity/PLAN-71090C52DB6C
+  - Spectrum LSF level 3 (for tech sellers) - https://yourlearning.ibm.com/activity/PLAN-71090C52DB6C
 
-Spectrum LSF Dev KT sessions - https://ibm.ent.box.com/folder/190881598214
+  - Spectrum LSF Dev KT sessions - https://ibm.ent.box.com/folder/190881598214
 
 ### Other Details 
 
-GitHub Repo - https://github.com/IBM-Cloud/hpc-cluster-lsf
+  - GitHub Repo - https://github.com/IBM-Cloud/hpc-cluster-lsf
 
-IBM Spectrum LSF Catalog tile - https://cloud.ibm.com/catalog/content/terraform-1623200063-71606cab-c6e1-4f95-a47a-2ce541dcbed8-global
+  - IBM Cloud Spectrum LSF Catalog tile - https://cloud.ibm.com/catalog/content/terraform-1623200063-71606cab-c6e1-4f95-a47a-2ce541dcbed8-global
 
-IBM Cloud Doc - https://cloud.ibm.com/docs/ibm-spectrum-lsf 
+  - IBM Cloud Doc - https://cloud.ibm.com/docs/ibm-spectrum-lsf 
 
 
 ## [****IBM Spectrum Symphony****](#IBM-Spectrum-Symphony)
 
-IBM Spectrum Symphony allows you to deploy high-performance computing (HPC) clusters that use IBM Spectrum Symphony as the HPC scheduling software. This offering uses open source Terraform-based automation to provision and configure IBM Cloud resources. With simple steps to define configuration properties and use automated deployment, you can build your own HPC cluster in minutes. IBM Spectrum Symphony also supports auto-scaling for certain cluster configurations, so worker nodes can be automatically added and removed from a cluster based on workload requirements. This allows you to take full advantage of consumption-based pricing and pay for cloud resources only when they are needed. In addition, this offering supports use of IBM Spectrum Scale for applications requiring a high-performance file system for sharing of data.
+IBM Spectrum Symphony allows you to deploy high-performance computing (HPC) clusters that use IBM Spectrum Symphony as the HPC scheduling software. This offering uses open-source Terraform-based automation to provision and configure IBM Cloud resources. With simple steps to define configuration properties and use automated deployment, you can build your own HPC cluster in minutes. IBM Spectrum Symphony also supports auto-scaling for certain cluster configurations, so worker nodes can be automatically added and removed from a cluster based on workload requirements. This allows you to take full advantage of consumption-based pricing and pay for cloud resources only when they are needed. In addition, this offering supports the use of IBM Spectrum Scale for applications requiring a high-performance file system for sharing data.
 
-**HPC on Symphony Training** - https://ibm.ent.box.com/folder/148582267055?s=fllcjn6dc66xf4ihws5hp2pq6wpjlr6q
+### Training and Dev KT videos
 
-**Spectrum Symphony level 2** - https://yourlearning.ibm.com/activity/PLAN-81A382B8872D
+  - HPC on Symphony Training - https://ibm.ent.box.com/folder/148582267055?s=fllcjn6dc66xf4ihws5hp2pq6wpjlr6q
+
+  - Spectrum Symphony level 2 - https://yourlearning.ibm.com/activity/PLAN-81A382B8872D
 
 ## [****Slurm on IBM Cloud****](#Slurm-on-IBM-Cloud)
 
