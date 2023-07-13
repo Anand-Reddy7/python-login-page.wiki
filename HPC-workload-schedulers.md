@@ -52,3 +52,13 @@ Slurm on IBM Cloud enables customers to deploy HPC clusters on IBM Cloud infrast
 ## [****4. Red Hat OpenShift for HPC****](#Red-Hat-OpenShift-for-HPC)
 
 Red Hat® OpenShift® for HPC enables you to deploy Red Hat OpenShift clusters on IBM Cloud® infrastructure for running HPC workloads. The deployment is performed by using Terraform and IBM Cloud Schematics as automation frameworks. 
+
+### Training and Dev KT videos
+
+  - OpenShift Dev KT session - https://ibm.ent.box.com/folder/192540202763
+
+### Other Details
+
+  - GitHub Repo - https://github.com/IBM-Cloud/hpc-cluster-openshift
+
+  - IBM Cloud Doc - https://cloud.ibm.com/docs/hpc-openshift
