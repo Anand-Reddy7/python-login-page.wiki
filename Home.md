@@ -4,19 +4,19 @@ HPC is technology that uses clusters of powerful processors, working in parallel
 ## **HPC on IBM Cloud**
 Discover Hybrid Cloud HPC solutions from IBM to capably meet today’s business needs. IBM offers a complete portfolio of integrated high-performance computing (HPC) solutions for hybrid cloud, which give you the flexibility to manage compute-intensive workloads on premises and/or in the cloud. With IBM solutions for HPC, you can realize faster time to value and optimize performance—while lowering costs associated with compute-intensive calculations, simulation modeling and regulatory requirements.
 
-#### **HPC Overview:**
+****HPC Overview:****
 
-- **HPC on IBM Cloud** - https://yourlearning.ibm.com/activity/IEC-10116010
+   - **HPC on IBM Cloud** - https://yourlearning.ibm.com/activity/IEC-10116010
 
-- https://www.ibm.com/topics/hpc - Read the first 7 sections
+   - https://www.ibm.com/topics/hpc - Read the first 7 sections
 
-- **HPC: Scaling MPI** - https://yourlearning.ibm.com/activity/IEC-10199817
+   - **HPC: Scaling MPI** - https://yourlearning.ibm.com/activity/IEC-10199817
 
-- **HPC FSS Pattern and AI & Foundational Models** - https://yourlearning.ibm.com/activity/IEC-10302824
+   - **HPC FSS Pattern and AI & Foundational Models** - https://yourlearning.ibm.com/activity/IEC-10302824
 
-- **HPC101** - https://ibm.seismic.com/Link/Content/DC23DQqbPJTRm8FCTDFFPbPW9qVP
+   - **HPC101** - https://ibm.seismic.com/Link/Content/DC23DQqbPJTRm8FCTDFFPbPW9qVP
 
-- **Introduction to HPC (first 7 slides)** - https://ibm.ent.box.com/s/ocz7mqx09vqw1lc0vuajpr1ebvke1w9b
+   - **Introduction to HPC (first 7 slides)** - https://ibm.ent.box.com/s/ocz7mqx09vqw1lc0vuajpr1ebvke1w9b
 
 ## **HPC Solutions**
 
