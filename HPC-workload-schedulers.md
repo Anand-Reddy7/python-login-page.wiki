@@ -33,10 +33,16 @@ IBM Spectrum Symphony allows you to deploy high-performance computing (HPC) clus
 
   - Spectrum Symphony level 2 - https://yourlearning.ibm.com/activity/PLAN-81A382B8872D
 
+  - Spectrum Symphony Dev KT session - https://ibm.ent.box.com/folder/188643485033
+
+  - Spectrum Symphony QA KT session - https://ibm.ent.box.com/folder/187937573207
+
 ### Other Details
 
   - GitHub Repo - https://github.com/IBM-Cloud/hpc-cluster-symphony
+
   - IBM Cloud Spectrum Symphony Catalog tile - https://cloud.ibm.com/catalog/content/terraform-1627942334-78300480-b376-4185-9812-b7ae00d82765-global
+
   - IBM Cloud Doc - https://cloud.ibm.com/docs/hpc-spectrum-symphony
 
 ## [****Slurm on IBM Cloud****](#Slurm-on-IBM-Cloud)
