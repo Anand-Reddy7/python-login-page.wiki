@@ -4,15 +4,15 @@ IBM Spectrum Scale is a high-performance, highly available, clustered file syste
 
 ### Training and Dev KT videos
 
-    - HPC Spectrum Scale - https://ibm.ent.box.com/folder/162189585659?s=6m9d3vyg8mywajcf73m1qyvuej8i9bmt
+  - HPC Spectrum Scale - https://ibm.ent.box.com/folder/162189585659?s=6m9d3vyg8mywajcf73m1qyvuej8i9bmt
 
-    - Spectrum Scale on IBM Cloud PREVAIL 2022 conference video presentation - https://ibm.ent.box.com/file/1027718276009?s=x371ofmh108i46r3oue4e1rdf3eldyp7Spectrum 
+  - Spectrum Scale on IBM Cloud PREVAIL 2022 conference video presentation - https://ibm.ent.box.com/file/1027718276009?s=x371ofmh108i46r3oue4e1rdf3eldyp7Spectrum 
 
-    - Scale on IBM Cloud PREVAIL 2022 conference slides - https://ibm.ent.box.com/file/1027724333222?s=qmfh2fgyi62xp842tdtzaxitgw82vntg
+  - Scale on IBM Cloud PREVAIL 2022 conference slides - https://ibm.ent.box.com/file/1027724333222?s=qmfh2fgyi62xp842tdtzaxitgw82vntg
 
-    - Scale Dev KT videos - https://ibm.ent.box.com/folder/188643838797
+  - Scale Dev KT videos - https://ibm.ent.box.com/folder/188643838797
    
-    - Scale QA KT videos - https://ibm.ent.box.com/folder/189423010031
+  - Scale QA KT videos - https://ibm.ent.box.com/folder/189423010031
 
 ### Other Details 
 
