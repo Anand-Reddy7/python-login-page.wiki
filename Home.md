@@ -36,3 +36,7 @@ Discover Hybrid Cloud HPC solutions from IBM to capably meet today’s business 
 ## **Additional Training related to WES HPC specific**
 
 - [Additional Training related to WES HPC specific](https://github.com/lazy-anand/python-login-page/wiki/Required_Software_Technologies)
+
+
+## **Mandatory Training for New Joiners**
+- 
