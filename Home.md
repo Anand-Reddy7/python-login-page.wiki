@@ -22,7 +22,7 @@ Discover Hybrid Cloud HPC solutions from IBM to capably meet today’s business 
 
 - [**HPC workload schedulers**](https://github.com/lazy-anand/python-login-page/wiki/HPC-workload-schedulers)
 
-- [****IBM Storage****](https://github.com/lazy-anand/python-login-page/wiki/HPC-Storage)
+- [****HPC Storage****](https://github.com/lazy-anand/python-login-page/wiki/HPC-Storage)
 
 ## **HPC Workforce**
 
