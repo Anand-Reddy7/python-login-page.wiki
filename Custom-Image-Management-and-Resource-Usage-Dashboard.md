@@ -10,6 +10,13 @@ We are using **Jenkins** to create custom images for our offerings like Spectrum
 
 
 ## Resource Usage Dashboard
+We are using **Kibana Dashboard** for Tracking IBM Cloud resource usage for individuals.
+
+  - **Kibana Dashboard** : http://10.249.64.11:5601/app/dashboards#/view/47250f90-5e4c-11ed-a60f-49d8cbb7ad9d?_g=(filters:!())
+  - UserName : user
+  - Password : elastic 
+
+**Note**: If you want to access Kibana Dashboard then you need to establish the [Client-to-Site VPN Connection](#client-to-site-connection). Then only you are able to access Kibana.
 
 
 
@@ -21,17 +28,12 @@ We are using **Jenkins** to create custom images for our offerings like Spectrum
 ```
 ## **Two types of VPN Connections**
 1. Client-to-Site Connection
+   - Use this [link](https://ibm.ent.box.com/file/1217990844584) to setup Client-to-Site Connection
+
 2. Site-to-Site Connection
+   - Use this [link](https://ibm.ent.box.com/file/1217997782475) to setup Site-to-Site Connection
+   - Demo Video [Here](https://ibm.ent.box.com/file/1217991878888)
 
-#### Client-to-Site Connection 
-
-- Use this [link](https://ibm.ent.box.com/file/1217990844584) to setup Client-to-Site Connection
-
-#### Site-to-Site Connection
-    
-- Use this [link](https://ibm.ent.box.com/file/1217997782475) to setup Site-to-Site Connection
-
-- Demo Video [Here](https://ibm.ent.box.com/file/1217991878888)
 
 
 
