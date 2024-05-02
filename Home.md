@@ -33,6 +33,7 @@ Discover Hybrid Cloud HPC solutions from IBM to capably meet today’s business 
 
 - [**SetUp Dev System**](https://github.com/lazy-anand/python-login-page/wiki/SetUp-Dev-System)
 - [**Custom Image Management and Resource Usage Dashboard**](https://github.com/lazy-anand/python-login-page/wiki/Custom-Image-Management-and-Resource-Usage-Dashboard)
+- [**Resource Usage Dashboard**](https://github.com/Anand-Reddy7/python-login-page/wiki/Custom-Image-Management-and-Resource-Usage-Dashboard#resource-usage-dashboard) 
 
 ## **Additional Training related to WES HPC specific**
 
